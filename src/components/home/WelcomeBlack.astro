@@ -1,6 +1,6 @@
 ---
 // "Καλώς ήλθατε" black rounded box + media column.
-// GR shows the company video (self-hosted in public/media/).
+// GR shows the company video (company YouTube channel).
 // EN mirrors the live page: the media wrapper is empty.
 import type { Lang } from '../../lib/i18n';
 
@@ -8,7 +8,7 @@ interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
-const VIDEO_SRC = '/media/final-video-hd.webm';
+const VIDEO_SRC = 'https://www.youtube-nocookie.com/embed/I-W06gytKJE';
 ---
 
 <section class="content_in_black_and_image_columns">
@@ -42,9 +42,7 @@ Its basic principle has always been product quality and customer service.</p>
       <div class="col-md-5">
         <div class="img_wrapper radius-24-16 overflow-hidden">
           {lang === 'el' && (
-            <video controls>
-              <source src={VIDEO_SRC} type="video/webm" />
-            </video>
+            <iframe src={VIDEO_SRC} title="Εταιρικό βίντεο Stathis" style="width:100%;aspect-ratio:16/9;border:0;display:block;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
           )}
         </div>
       </div>

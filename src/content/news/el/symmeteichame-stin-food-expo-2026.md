@@ -13,6 +13,4 @@ images:
 pubDate: 2026-03-26
 ---
 
-<video controls preload="metadata" style="width:100%;border-radius:1.6rem;">
-  <source src="/media/recap-foodexpo-2026.webm" type="video/webm" />
-</video>
+<iframe src="https://www.youtube-nocookie.com/embed/zQCFnmwIvyg" title="Η Stathis στην Food Expo 2026" style="width:100%;aspect-ratio:16/9;border:0;border-radius:1.6rem;display:block;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
