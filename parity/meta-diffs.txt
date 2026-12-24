@@ -21,3 +21,12 @@ proionta/psuktikoi-thalamoi-autokinitwn
 symmeteichame-stin-food-expo-2026
 van-rent
 xekinise-i-stadiaki-paradosi-45-ochimaton-stin-ayvens-gia-tin-liafarm
+
+# SEO titles + descriptions rewritten on the live site in Sep–Dec 2026 (after the
+# 29 Aug snapshot in export/html/). The new site carries the current live values,
+# copied verbatim on 2026-12-24.
+proionta/monwseis-autokinitwn-van
+en/van-insulation
+en/truck-refrigerators
+en/home
+/

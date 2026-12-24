@@ -4,8 +4,8 @@ path: proionta/psuktikoi-thalamoi-autokinitwn
 translationKey: psuktikoi-thalamoi-autokinitwn
 title: "Ψυκτικοί θάλαμοι φορτηγών"
 seo:
-  title: "Ψυκτικοί Θάλαμοι Φορτηγών - Stathis"
-  description: "Οι ψυκτικοί θάλαμοι φορτηγών κατασκευάζονται στις εγκαταστάσεις της εταιρείας στη Θεσσαλονίκη. Ξεχωρίζουν για την θερμομονωτική τους απόδοση και την εξαιρετική τους αντοχή, καθώς αποτελούνται από υλικά υψηλής ποιότητας, ευρωπαϊκής προέλευσης."
+  title: "Ψυκτικοί Θάλαμοι Φορτηγών | Κατασκευή Stathis"
+  description: "Ψυκτικοί θάλαμοι φορτηγών κατασκευασμένοι στη Θεσσαλονίκη με υλικά ευρωπαϊκής προέλευσης, στις διαστάσεις που χρειάζεστε."
 wpId: 2019
 images:
   - src: /src/assets/img/products/psuktikoi-thalamoi-autokinitwn/01-thalamos-kataskevi.png
@@ -94,6 +94,19 @@ images:
       </div>
       <span class="d-block ff-pfdin-bold fs-24 text-center">Διαχωριστικά Θαλάμου</span>
     </a>
+  </div>
+</div>
+
+<div class="brand_logos">
+  <h2>Εταιρείες Φορτηγών</h2>
+  <div class="brand_logos_grid">
+    <a href="/daf-truck-photos/"><img src="/img/brands/daf.png" alt="DAF" loading="lazy"></a>
+    <a href="/iveco-truck-photos/"><img src="/img/brands/iveco.png" alt="IVECO" loading="lazy"></a>
+    <a href="/man-truck-photos/"><img src="/img/brands/man.png" alt="MAN" loading="lazy"></a>
+    <a href="/mercedes-truck-photos/"><img src="/img/brands/mercedes-truck.png" alt="MERCEDES" loading="lazy"></a>
+    <a href="/mitsubishi-truck-photos/"><img src="/img/brands/mitsubishi.png" alt="MITSUBISHI" loading="lazy"></a>
+    <a href="/scania-truck-photos/"><img src="/img/brands/scania.png" alt="SCANIA" loading="lazy"></a>
+    <a href="/volvo-truck-photos/"><img src="/img/brands/volvo.png" alt="VOLVO" loading="lazy"></a>
   </div>
 </div>
 

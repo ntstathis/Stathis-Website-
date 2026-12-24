@@ -29,6 +29,7 @@ export const mainNav: Record<Lang, NavItem[]> = {
     { href: '#', label: 'Υπηρεσίες', mega: 'services' },
     { href: '/news/', label: 'Τα Νέα μας' },
     { href: '/diamorfwtis/', label: 'Διαμορφωτής' },
+    { href: '/epikoinwnia/', label: 'Ζητήστε Προσφορά' },
   ],
   en: [
     { href: '/en/home/', label: 'Home' },
@@ -37,6 +38,7 @@ export const mainNav: Record<Lang, NavItem[]> = {
     { href: '#', label: 'Services', mega: 'services' },
     { href: '/en/configurator/', label: 'Configurator' },
     { href: '/en/our-news/', label: 'Our news' },
+    { href: '/en/contact/', label: 'Request a Quote' },
   ],
 };
 

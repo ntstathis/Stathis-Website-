@@ -65,7 +65,7 @@ for (const p of expected) {
   if ((o.canonical ?? '').replace(/\/$/, '') !== (n.canonical ?? '').replace(/\/$/, ''))
     diffs.push(`canonical: "${o.canonical}" -> "${n.canonical}"`);
   if (diffs.length) {
-    if (allow.has(p) || allow.has('/' + p + '/')) { allowed++; continue; }
+    if (allow.has(p) || allow.has('/' + p + '/') || (p === '' && allow.has('/'))) { allowed++; continue; }
     fails++;
     console.error(`DIFF /${p}/`);
     for (const d of diffs) console.error('   ' + d);

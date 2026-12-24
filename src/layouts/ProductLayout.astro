@@ -165,5 +165,47 @@ const hasKoalaGrid = (entry.body ?? '').includes('koala-grid');
     width: 100%;
   }
 
+  /* brand-logo strip linking to the per-brand photo galleries
+     (old: section.homepage_black_section .items_wrapper, 5 cols desktop) */
+  .product_body :global(.brand_logos) {
+    background-color: var(--black);
+    border-radius: 2.4rem;
+    margin-bottom: 6rem;
+    padding: 4rem 2rem;
+  }
+  @media (min-width: 768px) {
+    .product_body :global(.brand_logos) { padding: 6rem 4rem; }
+  }
+  .product_body :global(.brand_logos h2) {
+    color: var(--white);
+    margin: 0 0 3rem;
+  }
+  .product_body :global(.brand_logos_grid) {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  @media (min-width: 768px) {
+    .product_body :global(.brand_logos_grid) { grid-template-columns: repeat(5, 1fr); }
+  }
+  @media (min-width: 1200px) {
+    .product_body :global(.brand_logos_grid) { grid-template-columns: repeat(7, 1fr); }
+  }
+  .product_body :global(.brand_logos_grid a) {
+    border-radius: 1.2rem;
+    display: block;
+    overflow: hidden;
+  }
+  .product_body :global(.brand_logos_grid img) {
+    aspect-ratio: 1;
+    display: block;
+    height: auto;
+    object-fit: cover;
+    transform: scale(1);
+    transition: all 0.1s linear;
+    width: 100%;
+  }
+  .product_body :global(.brand_logos_grid a:hover img) { transform: scale(1.05); }
+
   #productPage { padding-bottom: 2rem; }
 </style>

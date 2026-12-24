@@ -4,7 +4,8 @@ path: en/van-insulation
 translationKey: monwseis-autokinitwn-van
 title: "Van Insulation"
 seo:
-  title: "Van Insulation - Stathis"
+  title: "Van Insulation – Refrigerated Vans | Stathis"
+  description: "Van insulation with reinforced polyester and extruded polystyrene panels, with no thermal bridges. Anti-slip floor with marine plywood."
 wpId: 1851
 images:
   - src: /src/assets/img/products/van-insulation/01-partner-l2.jpg
@@ -100,6 +101,25 @@ images:
       </div>
       <span class="d-block ff-pfdin-bold fs-24 text-center">Partition in LCV</span>
     </a>
+  </div>
+</div>
+
+<div class="brand_logos">
+  <h2>Van Companies</h2>
+  <div class="brand_logos_grid">
+    <a href="/en/levc-van-photo/"><img src="/img/brands/levc.png" alt="LEVC" loading="lazy"></a>
+    <a href="/en/ford-van-photo/"><img src="/img/brands/ford.png" alt="FORD" loading="lazy"></a>
+    <a href="/en/fiat-van-photo/"><img src="/img/brands/fiat.png" alt="FIAT" loading="lazy"></a>
+    <a href="/en/farizon-van-photo/"><img src="/img/brands/farizon.png" alt="Farizon" loading="lazy"></a>
+    <a href="/en/citroen-van-photo/"><img src="/img/brands/citroen.png" alt="CITROEN" loading="lazy"></a>
+    <a href="/en/byd-van-photo/"><img src="/img/brands/byd.png" alt="BYD" loading="lazy"></a>
+    <a href="/en/vw-van-photo/"><img src="/img/brands/vw.png" alt="VW" loading="lazy"></a>
+    <a href="/en/toyota-van-photo/"><img src="/img/brands/toyota.png" alt="TOYOTA" loading="lazy"></a>
+    <a href="/en/renault-van-photo/"><img src="/img/brands/renault.png" alt="Renault" loading="lazy"></a>
+    <a href="/en/peugeot-van-photo/"><img src="/img/brands/peugeot.png" alt="peugot" loading="lazy"></a>
+    <a href="/en/opel-van-photo/"><img src="/img/brands/opel.png" alt="OPEL" loading="lazy"></a>
+    <a href="/en/mercedes-van-photo/"><img src="/img/brands/mercedes.png" alt="MERCEDES" loading="lazy"></a>
+    <a href="/en/maxus-van-photo/"><img src="/img/brands/maxus.png" alt="MAXUS" loading="lazy"></a>
   </div>
 </div>
 

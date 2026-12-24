@@ -10,3 +10,46 @@ en/thank-you
 # news pagination existed live (/news/page/2/) but was never in the sitemap
 news/page/2
 en/our-news/page/2
+
+# Brand photo galleries added on the live WP site 31 Aug – 14 Sep 2026, after the
+# parity snapshot (29 Aug). Imported 2026-12-24 from the live REST API.
+byd-van-photo
+citroen-van-photo
+daf-truck-photos
+en/byd-van-photo
+en/citroen-van-photo
+en/daf-truck-photos
+en/farizon-van-photo
+en/fiat-van-photo
+en/ford-van-photo
+en/iveco-truck-photos
+en/levc-van-photo
+en/man-truck-photos
+en/maxus-van-photo
+en/mercedes-truck-photos
+en/mercedes-van-photo
+en/mitsubishi-truck-photos
+en/opel-van-photo
+en/peugeot-van-photo
+en/renault-van-photo
+en/scania-truck-photos
+en/toyota-van-photo
+en/volvo-truck-photos
+en/vw-van-photo
+farizon-van-photo
+fiat-van-photo
+ford-van-photo
+iveco-truck-photos
+levc-van-photo
+man-truck-photos
+maxus-van-photo
+mercedes-truck-photos
+mercedes-van-photo
+mitsubishi-truck-photos
+opel-van-photo
+peugeot-van-photo
+renault-van-photo
+scania-truck-photos
+toyota-van-photo
+volvo-truck-photos
+vw-van-photo

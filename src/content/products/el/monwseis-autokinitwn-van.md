@@ -4,7 +4,8 @@ path: proionta/monwseis-autokinitwn-van
 translationKey: monwseis-autokinitwn-van
 title: "Τα πάντα για τις μονώσεις επαγγελματικών οχημάτων Van"
 seo:
-  title: "Μονώσεις Αυτοκινήτων Van - Stathis"
+  title: "Μονώσεις Αυτοκινήτων Van – Van Ψυγεία | Stathis"
+  description: "Μόνωση επαγγελματικών Van με πάνελ πολυεστέρα και εξηλασμένης πολυστερίνης, χωρίς θερμογέφυρες. Αντιολισθητικό πάτωμα με ξύλο θαλάσσης."
 wpId: 556
 images:
   - src: /src/assets/img/products/monwseis-autokinitwn-van/01-kit-monosis-panel.png
@@ -99,6 +100,25 @@ images:
       </div>
       <span class="d-block ff-pfdin-bold fs-24 text-center">Διαχωριστικά</span>
     </a>
+  </div>
+</div>
+
+<div class="brand_logos">
+  <h2>Εταιρείες Van</h2>
+  <div class="brand_logos_grid">
+    <a href="/levc-van-photo/"><img src="/img/brands/levc.png" alt="LEVC" loading="lazy"></a>
+    <a href="/ford-van-photo/"><img src="/img/brands/ford.png" alt="FORD" loading="lazy"></a>
+    <a href="/fiat-van-photo/"><img src="/img/brands/fiat.png" alt="FIAT" loading="lazy"></a>
+    <a href="/farizon-van-photo/"><img src="/img/brands/farizon.png" alt="Farizon" loading="lazy"></a>
+    <a href="/citroen-van-photo/"><img src="/img/brands/citroen.png" alt="CITROEN" loading="lazy"></a>
+    <a href="/byd-van-photo/"><img src="/img/brands/byd.png" alt="BYD" loading="lazy"></a>
+    <a href="/vw-van-photo/"><img src="/img/brands/vw.png" alt="VW" loading="lazy"></a>
+    <a href="/toyota-van-photo/"><img src="/img/brands/toyota.png" alt="TOYOTA" loading="lazy"></a>
+    <a href="/renault-van-photo/"><img src="/img/brands/renault.png" alt="Renault" loading="lazy"></a>
+    <a href="/peugeot-van-photo/"><img src="/img/brands/peugeot.png" alt="peugot" loading="lazy"></a>
+    <a href="/opel-van-photo/"><img src="/img/brands/opel.png" alt="OPEL" loading="lazy"></a>
+    <a href="/mercedes-van-photo/"><img src="/img/brands/mercedes.png" alt="MERCEDES" loading="lazy"></a>
+    <a href="/maxus-van-photo/"><img src="/img/brands/maxus.png" alt="MAXUS" loading="lazy"></a>
   </div>
 </div>
 

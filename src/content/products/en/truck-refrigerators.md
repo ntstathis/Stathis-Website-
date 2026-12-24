@@ -4,7 +4,8 @@ path: en/truck-refrigerators
 translationKey: psuktikoi-thalamoi-autokinitwn
 title: "Truck Refrigerators"
 seo:
-  title: "Truck Refrigerators - Stathis"
+  title: "Refrigerated Truck Bodies | Built by Stathis"
+  description: "Refrigerated truck bodies built in Thessaloniki with materials of European origin, to the dimensions you need."
 wpId: 2300
 images:
   - src: /src/assets/img/products/psuktikoi-thalamoi-autokinitwn/01-thalamos-kataskevi.png
@@ -97,6 +98,19 @@ images:
       </div>
       <span class="d-block ff-pfdin-bold fs-24 text-center">Partitions in trucks</span>
     </a>
+  </div>
+</div>
+
+<div class="brand_logos">
+  <h2>Truck Companies</h2>
+  <div class="brand_logos_grid">
+    <a href="/en/daf-truck-photos/"><img src="/img/brands/daf.png" alt="DAF" loading="lazy"></a>
+    <a href="/en/iveco-truck-photos/"><img src="/img/brands/iveco.png" alt="IVECO" loading="lazy"></a>
+    <a href="/en/man-truck-photos/"><img src="/img/brands/man.png" alt="MAN" loading="lazy"></a>
+    <a href="/en/mercedes-truck-photos/"><img src="/img/brands/mercedes-truck.png" alt="MERCEDES" loading="lazy"></a>
+    <a href="/en/mitsubishi-truck-photos/"><img src="/img/brands/mitsubishi.png" alt="MITSUBISHI" loading="lazy"></a>
+    <a href="/en/scania-truck-photos/"><img src="/img/brands/scania.png" alt="SCANIA" loading="lazy"></a>
+    <a href="/en/volvo-truck-photos/"><img src="/img/brands/volvo.png" alt="VOLVO" loading="lazy"></a>
   </div>
 </div>
 
